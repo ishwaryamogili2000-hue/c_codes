@@ -6,7 +6,7 @@ int main()
     char temp;
     int i=0,j=0;
 
-    //length of a string
+  /*  main branch */
     for(j=0;a[j]!='\0';j++)
     {
         j++;
